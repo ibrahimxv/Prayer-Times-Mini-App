@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Namaz vaxtları</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Namaz vaxtları</h1>
+    <p class="subtitle">London · Aladhan API (metod 2)</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="tabs" role="tablist">
+        <button class="tab active" id="tab-daily" role="tab" aria-selected="true">Günlük</button>
+        <button class="tab" id="tab-monthly" role="tab" aria-selected="false">Aylıq</button>
+      </div>
+
+      <div class="picker">
+        <button class="btn" id="prev" aria-label="Əvvəlki">‹</button>
+        <input type="date" id="date-input" aria-label="Tarix seçin">
+        <button class="btn" id="next" aria-label="Sonrakı">›</button>
+        <button class="btn btn-light" id="today">Bu gün</button>
+      </div>
+    </section>
+
+    <div id="status" class="status" hidden></div>
+
+    <section id="daily-view">
+      <h2 id="daily-title" class="view-title"></h2>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section id="monthly-view" hidden>
+      <h2 id="monthly-title" class="view-title"></h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tarix</th><th>Gün</th><th>Fajr</th><th>Sunrise</th>
+              <th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
